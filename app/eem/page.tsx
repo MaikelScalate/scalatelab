@@ -67,6 +67,7 @@ const [platform, setPlatform] = useState("");
 const [country, setCountry] = useState("España");
 const [currency, setCurrency] = useState("EUR (€)");
 const [analysisPeriod, setAnalysisPeriod] = useState("30D / 90D / 6M / 12M");
+const [activeCustomers, setActiveCustomers] = useState("");
 const [products, setProducts] = useState<ProductInput[]>([
   {
     id: 1,
@@ -573,6 +574,7 @@ const calculatedMetrics = {
       currency,
       analysisPeriod,
     },
+    activeCustomers,
     products,
     marketingData,
     conversionData,
@@ -656,6 +658,9 @@ const validateSection = (section: number): string | null => {
   const requiredPeriods = ["30D", "90D"];
 
   if (section === 2) {
+    if (!activeCustomers.trim()) {
+  return "Completa el número de Clientes activos.";
+}
     for (const period of marketingData.filter((item) =>
       requiredPeriods.includes(item.period)
     )) {
@@ -1490,7 +1495,33 @@ if (accessGranted) {
         Introduce los datos económicos de adquisición y marketing para cada periodo.
       </p>
     </div>
+<div className="mb-6 rounded-2xl border border-purple-400/20 bg-purple-500/[0.05] p-5 sm:p-6">
+  <h4 className="text-lg font-semibold text-purple-200">
+    Clientes activos
+  </h4>
 
+  <p className="mt-2 text-sm text-white/40">
+    Número de clientes únicos que han realizado al menos una compra
+    durante los últimos 12 meses si la marca vende productos no consumibles,
+    o durante los últimos 6 meses si vende productos consumibles.
+  </p>
+
+  <div className="mt-4">
+    <label className="mb-2 block text-sm text-white/60">
+      Clientes activos (clientes)
+    </label>
+
+    <input
+      type="number"
+      min="0"
+      step="1"
+      value={activeCustomers}
+      onChange={(e) => setActiveCustomers(e.target.value)}
+      placeholder="Introduce el número de clientes activos"
+      className="h-11 w-full rounded-xl border border-white/[0.12] bg-white/[0.04] px-4 text-sm text-white outline-none focus:border-purple-400/50"
+    />
+  </div>
+</div>
     {marketingData.map((periodData) => {
       const fields = [
         { key: "revenue", label: "Ingresos netos totales", unit: currency },
