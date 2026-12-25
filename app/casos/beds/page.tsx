@@ -37,7 +37,7 @@ const improvements: Improvement[] = [
   label: "Product Page",
   title: "Una Product Page clara y lista para vender más",
   intro:
-    "Optimizamos la ficha de producto con fotos a la altura y explicación clara, facilitamos la compra con una guía de tallas y aumentamos el ticket medio con crossells. En ciertos productos de cosmética, aplicamos suscripciones para aumentar la recurrencia.",
+    "Optimizamos la ficha de producto con fotos a la altura, prueba social, entrega estimada, beneficios, aumentamos el ticket medio con crossells y detalles hechos a código como son los selectores de variantes.",
   before: "/beds-pdp-before.png",
   after: "/beds-pdp-after.png",
     changes: [
@@ -53,7 +53,7 @@ const improvements: Improvement[] = [
     label: "Cart",
     title: "Un carrito diseñado para vender más",
     intro:
-      "Simplificamos y optimizamos el proceso de compra para mayor conversión: añadimos urgencia con cuenta atrás, una barra de progreso hacia el envío gratis y un sistema de cross-sells para aumentar el ticket medio. Listo para facturar el doble sin más publi.",
+      "Simplificamos y optimizamos el proceso de compra para mayor conversión: añadimos urgencia con cuenta atrás, beneficios bajo el botón y un sistema de cross-sells para aumentar el ticket medio. Listo para facturar el doble sin más publi.",
     before: "/beds-cart-before.mp4",
     after: "/beds-cart-after.mp4",
     changes: [
@@ -65,11 +65,11 @@ const improvements: Improvement[] = [
       "El carrito es el último gran punto de decisión antes del checkout. Una experiencia clara ayuda a que el usuario avance con mayor confianza.",
   },
     {
-  id: "builder",
-  label: "Builder Pack",
-  title: "Una experiencia visual a la altura de la marca",
-  intro:
-    "Creamos una experiencia visual orientada a reforzar la propuesta de la marca y permitir a los potenciales clientes crear su Propio Pack Vicca, ahorrando un 10% a partir de 3 productos elegidos. Aumentando así el ticket medio por pedido",
+ id: "builder",
+label: "Colecciones",
+title: "Colecciones organizadas para descubrir mejor",
+intro:
+  "Rediseñamos la presentación de las colecciones para facilitar la exploración del catálogo, mejorar la organización de los productos y ayudar al usuario a encontrar lo que necesita de forma más intuitiva.",
   before: "/vicca-builder-mobile.mp4",
   after: "/vicca-builder-desktop.mp4",
     changes: [
@@ -81,28 +81,28 @@ const improvements: Improvement[] = [
     "No queríamos que el rediseño se limitara a ordenar elementos. La experiencia debía transmitir mejor el valor de la marca y acompañar la intención de compra.",
   },
 
-  {
-    id: "about",
-    label: "About Us Page",
-    title: "Una About Page pensada para conectar",
-    intro:
-      "Rediseñamos la página About Us para trasladar la historia, personalidad y propuesta de valor de VICCA a una experiencia más visual, cercana y coherente con el resto del ecosistema digital.",
-    before: "/vicca-about-before.png",
-    after: "/vicca-about-after.png",
-    changes: [
-      "Una narrativa más clara alrededor de la marca.",
-      "Mayor protagonismo para la historia y personalidad de VICCA.",
-      "Una experiencia visual más coherente con el posicionamiento de la marca.",
-    ],
-    reason:
-      "La About Us Page no debía limitarse a contar quién está detrás de VICCA. La planteamos como una oportunidad para reforzar la conexión con la marca y transmitir mejor todo lo que representa.",
-  },
+ {
+  id: "about",
+  label: "Tiendas",
+  title: "Una página para descubrir las tiendas BEDS",
+  intro:
+    "Rediseámos la página para mostrar las tiendas físicas de BEDS, facilitando al usuario la búsqueda de sus establecimientos, acercándolo a la experiencia de marca más allá del entorno online con posibilidad de reservar cita previa.",
+  before: "/beds-tiendas-before.png",
+  after: "/beds-tiendas-after.png",
+  changes: [
+    "Presentación clara de las tiendas físicas de BEDS.",
+    "Información de los establecimientos más accesible y organizada.",
+    "Una experiencia visual alineada con la identidad de marca.",
+  ],
+  reason:
+    "La página de tiendas debía facilitar que los usuarios descubrieran los establecimientos BEDS, encontraran la información que necesitan y pudieran dar el paso de visitar una tienda física."
+},
     {
     id: "email",
-    label: "Email Mkt",
-    title: "Una estrategia de Email Marketing para convertir",
+    label: "Email & Sms Mkt",
+    title: "Una estrategia de Email & SMS Marketing para convertir",
     intro:
-      "Creamos una estrategia  base de captación y comunicación para acompañar al usuario desde el primer contacto con la marca hasta la compra, combinando pop-ups y diseños de emails creados específicamente para VICCA. ",
+      "Creamos una estrategia  base de captación y comunicación para acompañar al usuario desde el primer contacto con la marca hasta la compra, combinando pop-ups y diseños de emails/sms creados específicamente para Bed's. ",
     before: "",
     after: "",
     changes: [
@@ -118,7 +118,7 @@ const improvements: Improvement[] = [
   label: "Publi & Content",
   title: "Contenido y Publi pensado para escalar",
   intro:
-    "Analizamos la estrategia de comunicación de VICCA y planteamos una estrategia de contenido y publi orientada a mejorar la percepción de marca, generar más impacto y convertir mejor a su audiencia en clientas fieles. Dejamos un pequeño vistazo.",
+    "Analizamos la estrategia de comunicación de Bed's y planteamos una estrategia de contenido y publi orientada a mejorar la percepción de marca, generar más impacto y convertir mejor a su audiencia en clientas fieles. Dejamos un pequeño vistazo.",
   before: "",
   after: "",
   changes: [
@@ -1193,7 +1193,7 @@ gap-10
   `}
 >
 {/* ===================================================
-    COMPRA EL LOOK & BUILDER MOCKUP — MÓVIL
+    COLECCIONES — MÓVIL
 =================================================== */}
 
 {(active.id === "look" || active.id === "builder") && (
@@ -1215,11 +1215,7 @@ gap-10
     >
       <div className="overflow-hidden rounded-[1.05rem] bg-white">
         <video
-          src={
-  active.id === "look"
-    ? "/vicca-look-mobile.mp4"
-    : "/vicca-builder-mobile.mp4"
-}
+          src="/beds-colecciones-mobile.mp4"
           className="block h-auto w-full object-contain"
           muted
           loop
@@ -1232,7 +1228,7 @@ gap-10
 )}
 
 {/* ===================================================
-    COMPRA EL LOOK & BUILDER — ORDENADOR + MOBILE
+    COLECCIONES — ORDENADOR + MÓVIL
 =================================================== */}
 
 {(active.id === "look" || active.id === "builder") && (
@@ -1276,11 +1272,7 @@ gap-10
 
           <video
             key={`${active.id}-desktop`}
-            src={
-              active.id === "look"
-                ? "/vicca-look-desktop.mp4"
-                : "/vicca-builder-desktop.mp4"
-            }
+            src="/beds-colecciones-desktop.mp4"
             className="block h-auto w-full object-contain"
             muted
             loop
@@ -1317,11 +1309,7 @@ gap-10
 
             <video
               key={`${active.id}-mobile`}
-              src={
-                active.id === "look"
-                  ? "/vicca-look-mobile.mp4"
-                  : "/vicca-builder-mobile.mp4"
-              }
+              src="/beds-colecciones-mobile.mp4"
               className="block h-auto w-full object-contain"
               muted
               loop
@@ -1849,7 +1837,7 @@ hide-scrollbar
 >
   <img
     src="/beds-pdp-desktop.png"
-    alt="Vista de la Product Page de Vicca en ordenador"
+    alt="Vista de la Product Page de Bed's en ordenador"
     className="
       block
       h-auto
@@ -1936,7 +1924,7 @@ hide-scrollbar
             <div className="h-[570px] overflow-hidden rounded-[1.05rem] bg-white">
 
               <video
-                src="/vicca-email-mobile.mp4"
+                src="/beds-email-mobile.mp4"
                 className="block h-full w-full object-cover object-center"
                 muted
                 loop
@@ -1982,7 +1970,7 @@ hide-scrollbar
             <div className="h-[430px] overflow-hidden rounded-[1.05rem] bg-black">
 
               <video
-                src="/vicca-email-desktop.mp4"
+                src="/beds-email-desktop.mp4"
                 className="block h-full w-full object-contain"
                 muted
                 loop
@@ -2052,8 +2040,8 @@ hide-scrollbar
               <div className="relative h-[560px] overflow-y-auto overflow-x-hidden hide-scrollbar rounded-[1.05rem] bg-white sm:h-[500px] lg:h-[430px]">
 
   <img
-    src="/vicca-email-1.png"
-    alt="Diseño de email marketing de Vicca"
+    src="/beds-email-1.png"
+    alt="Diseño de email marketing de Bed's"
     className="block h-auto w-full object-contain"
   />
 
@@ -2119,8 +2107,8 @@ hide-scrollbar
               <div className="relative h-[560px] overflow-y-auto overflow-x-hidden hide-scrollbar rounded-[1.05rem] bg-white sm:h-[500px] lg:h-[430px]">
 
   <img
-    src="/vicca-email-2.png"
-    alt="Segundo diseño de email marketing de Vicca"
+    src="/beds-email-2.png"
+    alt="Segundo diseño de email marketing de Bed's"
     className="block h-auto w-full object-contain"
   />
 </div>
@@ -2235,7 +2223,7 @@ hide-scrollbar
           >
 
             <video
-  src="/vicca-publi-content-mobile.mp4"
+  src="/beds-publi-content-mobile.mp4"
   className="block h-auto w-full object-contain"
   muted
   loop
@@ -2295,7 +2283,7 @@ hide-scrollbar
           >
 
            <video
-  src="/vicca-publi-content-desktop.mp4"
+  src="/beds-publi-content-desktop.mp4"
   className="block h-auto w-full object-contain"
   muted
   loop
