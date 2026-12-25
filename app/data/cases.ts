@@ -1,3 +1,4 @@
+
 export const cases = [
   {
     name: "Origenes",
@@ -17,6 +18,13 @@ export const cases = [
     name: "Vicca",
     image: "/images/vicca.png",
     href: "/casos/vicca",
+    hasPage: true,
+  },
+
+  {
+    name: "BEDS",
+    image: "/images/beds.png",
+    href: "/casos/beds",
     hasPage: true,
   },
 ];
