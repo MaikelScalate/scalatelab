@@ -113,22 +113,6 @@ intro:
     reason:
       "El objetivo era aprovechar el tráfico existente y convertirlo también en una relación directa con la marca.",
   },
-  {
-  id: "publi",
-  label: "Publi & Content",
-  title: "Contenido y Publi pensado para escalar",
-  intro:
-    "Analizamos la estrategia de comunicación de Bed's y planteamos una estrategia de contenido y publi orientada a mejorar la percepción de marca, generar más impacto y convertir mejor a su audiencia en clientas fieles. Dejamos un pequeño vistazo.",
-  before: "",
-  after: "",
-  changes: [
-    "Diseños de anuncios estáticos alineados con la identidad de VICCA.",
-    "Mejoras sobre el contenido actual para aumentar su impacto.",
-    "Una estructura de contenido pensada para escalar.",
-  ],
-  reason:
-    "La comunidad y la atención ya existen. El objetivo es convertir ese activo en un sistema de contenido y publicidad capaz de generar más oportunidades de crecimiento.",
-},
 ];
 
 const challengePoints = [
@@ -1880,118 +1864,13 @@ hide-scrollbar
         POP-UPS + EMAILS
     =================================================== */}
 
-    <div className="relative z-10 grid grid-cols-1 gap-6 lg:grid-cols-[1.90fr_0.775fr_0.775fr]">
-      {/* ===================================================
-          POP-UPS
-      =================================================== */}
-
-      <div className="lg:col-span-1">
-
-        <div className="mb-6 flex items-center gap-3 px-1">
-
-          <span className="relative flex h-4 w-4 items-center justify-center">
-            <span className="absolute h-4 w-4 animate-ping rounded-full border border-[#A855F7]/30" />
-            <span className="absolute h-3 w-3 rounded-full border border-[#A855F7]/45" />
-            <span className="relative h-1.5 w-1.5 rounded-full bg-[#A855F7] shadow-[0_0_12px_#A855F7]" />
-          </span>
-
-          <span className="text-[10px] font-semibold uppercase tracking-[0.28em] text-white/70">
-            Pop-ups
-          </span>
-
-        </div>
-
-        {/* MÓVIL */}
-
-        <div className="lg:hidden">
-
-          <div
-            className="
-              relative
-              mx-auto
-              w-full
-              max-w-[500px]
-              overflow-hidden
-              rounded-[1.5rem]
-              border
-              border-[#7C3AED]/25
-              bg-[#0A0A0C]
-              p-2
-              shadow-[0_30px_100px_rgba(124,58,237,0.12)]
-            "
-          >
-
-            <div className="h-[570px] overflow-hidden rounded-[1.05rem] bg-white">
-
-              <video
-                src="/beds-email-mobile.mp4"
-                className="block h-full w-full object-cover object-center"
-                muted
-                loop
-                autoPlay
-                playsInline
-              />
-
-            </div>
-
-          </div>
-
-        </div>
-
-        {/* ORDENADOR */}
-
-        <div className="group hidden lg:block">
-
-          <div
-            className="
-              relative
-              mx-auto
-              w-full
-              max-w-[1400px]
-              overflow-hidden
-              rounded-[1.5rem]
-              border
-              border-[#7C3AED]/25
-              bg-[#0A0A0C]
-              p-2
-              shadow-[0_30px_100px_rgba(124,58,237,0.12)]
-              transition-all
-              duration-500
-              group-hover:border-[#A855F7]/40
-            "
-          >
-
-            <div className="flex h-8 items-center gap-1.5 px-3">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#3B82F6]/70" />
-              <span className="h-1.5 w-1.5 rounded-full bg-[#7C3AED]/70" />
-              <span className="h-1.5 w-1.5 rounded-full bg-[#D946EF]/70" />
-            </div>
-
-            <div className="h-[430px] overflow-hidden rounded-[1.05rem] bg-black">
-
-              <video
-                src="/beds-email-desktop.mp4"
-                className="block h-full w-full object-contain"
-                muted
-                loop
-                autoPlay
-                playsInline
-              />
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-
+    <div className="relative z-10">
 
       {/* ===================================================
           EMAIL MARKETING
       =================================================== */}
 
-      <div className="lg:col-span-2">
+      <div className="w-full lg:w-1/2">
 
         <div className="mb-6 flex items-center gap-3 px-1">
 
@@ -2008,7 +1887,7 @@ hide-scrollbar
         </div>
 
 
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-6">
+       <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-5">
 
           {/* EMAIL 1 */}
 
@@ -2037,7 +1916,7 @@ hide-scrollbar
                 <span className="h-1.5 w-1.5 rounded-full bg-[#D946EF]/70" />
               </div>
 
-              <div className="relative h-[560px] overflow-y-auto overflow-x-hidden hide-scrollbar rounded-[1.05rem] bg-white sm:h-[500px] lg:h-[430px]">
+              <div className="relative h-[320px] overflow-y-auto overflow-x-hidden hide-scrollbar rounded-[1.05rem] bg-white sm:h-[360px] lg:h-[380px]">
 
   <img
     src="/beds-email-1.png"
@@ -2104,7 +1983,7 @@ hide-scrollbar
                 <span className="h-1.5 w-1.5 rounded-full bg-[#D946EF]/70" />
               </div>
 
-              <div className="relative h-[560px] overflow-y-auto overflow-x-hidden hide-scrollbar rounded-[1.05rem] bg-white sm:h-[500px] lg:h-[430px]">
+              <div className="relative h-[320px] overflow-y-auto overflow-x-hidden hide-scrollbar rounded-[1.05rem] bg-white sm:h-[360px] lg:h-[380px]">
 
   <img
     src="/beds-email-2.png"
@@ -2151,156 +2030,7 @@ hide-scrollbar
 
   </div>
 )}
-{/* =======================================================
-    PUBLI & CONTENT — SHOWCASE
-======================================================= */}
 
-{active.id === "publi" && (
-  <div className="mt-12 lg:mt-16">
-
-    {/* GLOW */}
-
-    <div
-      className="
-        pointer-events-none
-        absolute
-        left-1/2
-        top-1/2
-        h-[650px]
-        w-[1000px]
-        -translate-x-1/2
-        -translate-y-1/2
-        rounded-full
-        bg-[#7C3AED]/10
-        blur-[180px]
-      "
-    />
-
-    <div className="relative z-10">
-
-      {/* ===================================================
-          MÓVIL — UN SOLO MOCKUP
-      =================================================== */}
-
-      <div className="lg:hidden">
-
-        <div
-          className="
-            relative
-            mx-auto
-            w-full
-            max-w-[500px]
-            overflow-visible
-            rounded-[1.5rem]
-            border
-            border-[#7C3AED]/25
-            bg-[#0A0A0C]
-            p-2
-            shadow-[0_30px_100px_rgba(124,58,237,0.12)]
-          "
-        >
-
-          {/* TOP BAR */}
-
-          <div className="flex h-8 items-center gap-1.5 px-3">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#3B82F6]/70" />
-            <span className="h-1.5 w-1.5 rounded-full bg-[#7C3AED]/70" />
-            <span className="h-1.5 w-1.5 rounded-full bg-[#D946EF]/70" />
-          </div>
-
-          {/* CONTENIDO */}
-
-          <div
-            className="
-              relative
-              h-[570px]
-              overflow-y-auto
-              overflow-x-hidden
-              hide-scrollbar
-              rounded-[1.05rem]
-              bg-white
-            "
-          >
-
-            <video
-  src="/beds-publi-content-mobile.mp4"
-  className="block h-auto w-full object-contain"
-  muted
-  loop
-  autoPlay
-  playsInline
-/>
-
-          </div>
-
-        </div>
-
-      </div>
-
-
-      {/* ===================================================
-          ORDENADOR — UN SOLO MOCKUP
-      =================================================== */}
-
-      <div className="hidden lg:block">
-
-        <div
-          className="
-            relative
-            mx-auto
-            w-full
-            max-w-[1400px]
-            overflow-visible
-            rounded-[1.5rem]
-            border
-            border-[#7C3AED]/25
-            bg-[#0A0A0C]
-            p-2
-            shadow-[0_30px_100px_rgba(124,58,237,0.12)]
-          "
-        >
-
-          {/* TOP BAR */}
-
-          <div className="flex h-8 items-center gap-1.5 px-3">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#3B82F6]/70" />
-            <span className="h-1.5 w-1.5 rounded-full bg-[#7C3AED]/70" />
-            <span className="h-1.5 w-1.5 rounded-full bg-[#D946EF]/70" />
-          </div>
-
-          {/* CONTENIDO */}
-
-          <div
-            className="
-              relative
-              h-[520px]
-              overflow-y-auto
-              overflow-x-hidden
-              hide-scrollbar
-              rounded-[1.05rem]
-              bg-white
-            "
-          >
-
-           <video
-  src="/beds-publi-content-desktop.mp4"
-  className="block h-auto w-full object-contain"
-  muted
-  loop
-  autoPlay
-  playsInline
-/>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-)}
   {/* =======================================================
       CTA
   ======================================================= */}
